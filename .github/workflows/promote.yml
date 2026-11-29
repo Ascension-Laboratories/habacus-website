@@ -1,0 +1,24 @@
+name: Promote
+
+# Release the website: fast-forward `main` (production) to `staging`.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: promote
+  cancel-in-progress: false
+
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging
+          fetch-depth: 0
+      - name: Fast-forward main to staging
+        run: git push origin origin/staging:refs/heads/main
