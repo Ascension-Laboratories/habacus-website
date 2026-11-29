@@ -34,3 +34,10 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Branch flow and releases
+
+- Open PRs against `staging`; they are squash-merged.
+- `main` is production (Vercel deploys it, and it serves the AASA / `assetlinks.json` files), so it must only contain reviewed code from `staging`.
+- To release, run the **Promote** workflow (Actions tab, `workflow_dispatch`). It fast-forwards `main` to `staging` and fails if that is not possible.
+- The site is not versioned, so there are no tags or release PRs.
