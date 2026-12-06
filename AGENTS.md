@@ -28,7 +28,7 @@ it short, link to deeper docs instead of copying them, and update it in the same
 ## Linear
 
 Work is tracked in the Linear team HAB (Habacus Engineering). Company operations (store listing, legal,
-billing, accounts, support) are in the Linear team ASC (Ascension Labs Ops, tickets `ASC-n`, no cycles);
+billing, accounts, support) are in the Linear team ASC (Ascension Labs Ops, tickets `ASC-n`);
 engineering PRs still reference `HAB-n`. The Linear documents are the source of truth for board conventions;
 this section only summarises what an agent needs while coding. Start with "Habacus Engineering", then see the
 team HAB Documents: "How we use Linear (read this first)", "How to write a ticket", "Instructions for coding
@@ -44,7 +44,7 @@ agents" and "Release process".
   real-device checks, decisions). Leave `agent-ready` tickets unassigned until someone starts them.
 - Claiming a ticket: assign it to the human who started you (never the shared login "Ascension Admin"), then
   move it to In Progress. Comment on the ticket when you finish or are blocked (add `blocked`). Never change
-  priority, project or cycle unless asked.
+  priority or project unless asked.
 - Projects sit under four initiatives (Beta launch (iOS), Product quality, Engineering foundations, Growth).
   Projects: TestFlight beta build, Server rollout (v0.1.0), Store listing and legal, Audit fixes, Android
   parity, Release and CI setup, Agent and docs setup, App Store optimisation, Analytics and retention.
