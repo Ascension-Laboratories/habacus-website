@@ -1,5 +1,10 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Working on this repo (humans and agents)
+
+Read [`AGENTS.md`](AGENTS.md) first: branch flow (PRs target `staging`), conventional-commit PR titles, how to
+link work to Linear, and the checks to run.
+
 ## Getting Started
 
 First, run the development server:
