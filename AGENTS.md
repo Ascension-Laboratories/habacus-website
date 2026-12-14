@@ -39,3 +39,10 @@ What to do (needs the user, since the fingerprint comes from their signing keys)
 The app side needs no change: `android.package` is already `com.habacus.app`
 and the login/signup fields already set `autoComplete`, which Android maps to
 autofill hints.
+
+## How Habacus runs
+
+Environments, hosting, DNS (GoDaddy), Auth0 and the release flow are documented in
+[`habacus-app/docs/ENVIRONMENTS.md`](https://github.com/Ascension-Laboratories/habacus-app/blob/staging/docs/ENVIRONMENTS.md).
+Read it before changing anything that touches the app's universal links (`apple-app-site-association`, `assetlinks.json`) or
+domains, and update it when you change them. Never put secrets in it.
